@@ -2,11 +2,12 @@
 
 Code for running the RFID readers tagged to the squirrels
 
-Secrets.h contains both the name of the wifi network and the password.  Toggle back and forth using the comment function inside Secrets.h.
+Secrets.h contains both the name of the wifi network and the password.  Toggle back and forth using the comment function inside Secrets.h.  Compile and upload the specific wifi name and password.  If you need to test away from Paula's house, you may need to use a wifi mobile hotspot.  
 
 Clock can be re-calibrated by running the DS3231_simple.ino function in arduino and uploading it to the RFID Reader.
 
 The name of the reader can be changed insde of the squirrels arduino code.  Make sure the name is written on the top of the reader and the inside of the reader, all matching up to the name in the code.  
 
+All of the squirrel interactions should display in the thingspeak account: https://thingspeak.com/channels/1786088 .
 
 
