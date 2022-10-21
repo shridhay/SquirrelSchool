@@ -8,6 +8,8 @@ Clock can be re-calibrated by running the DS3231_simple.ino function in arduino 
 
 The name of the reader can be changed insde of the squirrels arduino code.  Make sure the name is written on the top of the reader and the inside of the reader, all matching up to the name in the code.  
 
+The antennae wires are very fragile, handle them with care.
+
 All of the squirrel interactions should display in the thingspeak account: https://thingspeak.com/channels/1786088 .
 
 
