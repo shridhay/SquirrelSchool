@@ -10,6 +10,6 @@ The name of the reader can be changed insde of the squirrels arduino code.  Make
 
 The antennae wires are very fragile, handle them with care.  The antennae itself is pass-through, meaning that the small mammal that hass the RFID chip will need to pass through the sensor "square" for the reader to register.
 
-All of the squirrel interactions should display in the thingspeak account: https://thingspeak.com/channels/1786088 .
+All of the squirrel interactions should display in the thingspeak account: .
 
 
