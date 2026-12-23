@@ -8,8 +8,8 @@ Clock can be re-calibrated by running the DS3231_simple.ino function in arduino 
 
 The name of the reader can be changed insde of the squirrels arduino code.  Make sure the name is written on the top of the reader and the inside of the reader, all matching up to the name in the code.  
 
-The antennae wires are very fragile, handle them with care.  The antennae itself is pass-through, meaning that the small mammal that hass the RFID chip will need to pass through the sensor "square" for the reader to register.
+The antennae wires are very fragile, handle them with care.  The antennae itself is pass-through, meaning that the small mammal that has the RFID chip will need to pass through the sensor "square" for the reader to register to the Thingspeak account.
 
-All of the squirrel interactions should display in the thingspeak account: .
+All of the squirrel interactions should display in the Thingspeak account.
 
 
