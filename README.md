@@ -1,6 +1,6 @@
 # SquirrelSchool
 
-Code for running the RFID readers tagged to the squirrels
+Code for running the RFID readers tagged to the squirrels.
 
 Secrets.h contains both the name of the wifi network and the password.  Toggle back and forth using the comment function inside Secrets.h.  Compile and upload the specific wifi name and password.  If you need to test away from Paula's house, you may need to use a wifi mobile hotspot.  
 
