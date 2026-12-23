@@ -1,8 +1,8 @@
 # SquirrelSchool
 
-This GitHub repository contains code for running the RFID readers tagged to the squirrels. A squirrel that is tagged and picked up by the RFID scanner will be registered on the Thingspeak online database. The RFID scanner module consists of an Arduino Uno, a DS3231 module, an SD Card Module, and an SD card.  
+This GitHub repository contains code for running the RFID readers tagged to the squirrels. A squirrel that is tagged and picked up by the RFID scanner will be registered on the Thingspeak online database. The RFID scanner module consists of an Arduino Uno, a DS3231 module, an SD Card Module (almost any will do), and an SD card.  
 
-Secrets.h contains both the name of the wifi network and the password.  Toggle back and forth using the comment function inside Secrets.h.  Compile and upload the specific wifi name and password.  If you need to test away from Paula's house, you may need to use a wifi mobile hotspot.  
+Secrets.h contains both the name of the wifi network and the password.  Toggle back and forth using the comment function inside Secrets.h.  Compile and upload the specific wifi name and password.  If you need to test away from a home wifi, you may need to use a wifi mobile hotspot.  
 
 Clock can be re-calibrated by running the DS3231_simple.ino function in arduino and uploading it to the RFID Reader.
 
