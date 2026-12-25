@@ -6,7 +6,7 @@ Secrets.h contains both the name of the wifi network and the password.  Toggle b
 
 Clock can be re-calibrated by running the DS3231_simple.ino function in arduino and uploading it to the RFID Reader.
 
-The name of the reader can be changed insde of the squirrels arduino code.  Make sure the name is written on the top of the reader and the inside of the reader, all matching up to the name in the code.  
+The name of the reader can be changed in the squirrels.ino file.  Make sure the name is written on the top of the reader and the inside of the reader, all matching up to the name in the code.  
 
 The antennae wires are very fragile, handle them with care.  The antennae itself is pass-through, meaning that the small mammal that has the RFID chip will need to pass through the sensor "square" for the reader to register to the Thingspeak account.
 
